@@ -357,3 +357,46 @@
   object-fit: contain;
   aspect-ratio: 1 / 1;
 }
+/* Circular header logo */
+.navbar .logo img,
+.navbar .nav-logo img,
+.navbar .brand img,
+header .logo img,
+header .nav-logo img {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  display: block;
+}
+/* Circular header logo */
+.brand img {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  display: block;
+  overflow: hidden;
+}
+
+/* Mobile header logo */
+@media (max-width: 600px) {
+  .brand img {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+}
+.instagram-link {
+  color: var(--brown);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.instagram-link:hover {
+  color: #c13584;
+}
